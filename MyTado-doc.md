@@ -1,4 +1,4 @@
-# Plugin MyTado <img src="https://github.com/eperche-fr/docs/blob/main/MyTado/docs/MyTado_icon.png" width="60">
+# <img src="https://github.com/eperche-fr/docs/blob/main/MyTado/docs/MyTado_icon.png" width="60"> Plugin MyTado
 Le plugin **MyTado** permet de récupérer les données de vos objets connectés Tado ainsi que les infos météo gérées par Tado.
 
 Le rafraîchissement de ces données s’effectue toutes les 30 minutes.
